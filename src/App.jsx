@@ -1,4 +1,3 @@
-import Card from './components/Card.jsx'
 import Leftside from './components/Leftside.jsx'
 import Rightside from './components/Rightside.jsx'
 import Navbar from './components/Navbar.jsx'

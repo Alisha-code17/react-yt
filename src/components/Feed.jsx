@@ -40,7 +40,7 @@ const Feed = () => {
             <div>
                 <img src={story4}  className="w-23 h-23 rounded-full object-cover" />
                  <h3 className="text-sm font-base text-gray-900  py-2">
-                              Kamran Lodhi
+                              Kamran Ahmad
                  </h3>
             </div>
         </div>
