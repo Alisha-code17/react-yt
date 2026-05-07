@@ -79,25 +79,25 @@ const Leftside = () => {
       <div className=" third flex items-center gap-4 py-4 px-9">
         <img src={pic1} alt='{altprofileImg}' className="w-8 h-8 object-cover rounded-[7px]" />
         <h4 className="text-lg font-semibold text-gray-700 px-3">
-          First Name
+          Design Hub
         </h4>
       </div>
       <div className=" third flex items-center gap-4 py-4 px-9">
         <img src={pic2} alt='{altprofileImg}' className="w-8 h-8 object-cover rounded-[7px]" />
         <h4 className="text-lg font-semibold text-gray-700 px-3">
-          Second Name
+          Dev Notes
         </h4>
       </div>
       <div className=" third flex items-center gap-4 py-4 px-9">
         <img src={pic3} alt='{altprofileImg}' className="w-8 h-8 object-cover rounded-[7px]" />
         <h4 className="text-lg font-semibold text-gray-700 px-3">
-          Third Name
+          My Workspace
         </h4>
       </div>
       <div className=" third flex items-center gap-4 py-4 px-9">
         <img src={pic4} alt='{altprofileImg}' className="w-8 h-8 object-cover rounded-[7px]" />
         <h4 className="text-lg font-semibold text-gray-700 px-3">
-          Fourth Name
+          UI Practice
         </h4>
       </div>
 
